@@ -146,6 +146,7 @@ Your support for MPEG-DL-TOOL's development is a great encouragement. The suppor
 All features are available whether or not you support it (supporting does not unlock features or come with rewards).
 
 - From Japan: [OFUSE](https://ofuse.me/c3ac3f49)
+- From outside Japan: [Ko-fi](https://ko-fi.com/szaksoftware)
 
 ## Terms of use and disclaimer
 
